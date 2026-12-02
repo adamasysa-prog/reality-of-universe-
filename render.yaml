@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: rou-multiplayer
+    runtime: docker
+    dockerfilePath: ./server/Dockerfile
+    dockerContext: ./server
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: MAX_PLAYERS
+        value: "5"

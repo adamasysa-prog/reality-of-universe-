@@ -1,0 +1,10 @@
+{
+  "name": "rou-multiplayer-server",
+  "version": "1.0.0",
+  "description": "Serwer przekazujący (relay) multiplayer do Realities of Universe - do 5 graczy",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" },
+  "license": "MIT"
+}
